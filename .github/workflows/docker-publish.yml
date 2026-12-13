@@ -58,4 +58,4 @@ jobs:
 
       - name: Redeploy Docker Compose stack
         shell: powershell
-        run: docker compose up -d --build
+        run: docker compose -p cscu-project3 up -d --build
